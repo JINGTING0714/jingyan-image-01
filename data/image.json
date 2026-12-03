@@ -6743,7 +6743,7 @@
     "operationId": "image:eb4effc69d92986e92d39571653e66d109d06dae7a95311c1963840397b900f7",
     "sha256": "eb4effc69d92986e92d39571653e66d109d06dae7a95311c1963840397b900f7",
     "sequence": 211,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_7370",
