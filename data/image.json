@@ -7185,7 +7185,7 @@
     "operationId": "image:77e797888a55ae82c3981925f21f9b2a28013ce4e6e4e0a21473322933b3ec0e",
     "sha256": "77e797888a55ae82c3981925f21f9b2a28013ce4e6e4e0a21473322933b3ec0e",
     "sequence": 224,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_7407",
