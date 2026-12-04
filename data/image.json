@@ -6981,7 +6981,7 @@
     "operationId": "image:ab3f4d161b6e2b23d4b303d7fedc72be6aaa60158ea08e3b23aa7abf084efb54",
     "sha256": "ab3f4d161b6e2b23d4b303d7fedc72be6aaa60158ea08e3b23aa7abf084efb54",
     "sequence": 218,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_7376",
