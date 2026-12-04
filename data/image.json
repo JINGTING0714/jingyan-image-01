@@ -6879,7 +6879,7 @@
     "operationId": "image:161cb93aacefc3d8fa9793f2bcf6d376623033570bb165ace59f46e34acb3fdd",
     "sha256": "161cb93aacefc3d8fa9793f2bcf6d376623033570bb165ace59f46e34acb3fdd",
     "sequence": 215,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_7380",
