@@ -6913,7 +6913,7 @@
     "operationId": "image:41ef9f64f936af6bbc7ffa46514f082f0498c2fc8ea712a8bf7bf674e9d8bd59",
     "sha256": "41ef9f64f936af6bbc7ffa46514f082f0498c2fc8ea712a8bf7bf674e9d8bd59",
     "sequence": 216,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_7378",
