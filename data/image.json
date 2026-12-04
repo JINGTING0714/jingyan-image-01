@@ -7593,7 +7593,7 @@
     "operationId": "image:d57cd81afcee15ba1949ff07a3a1846343e64139260249a6f607236dab7c0144",
     "sha256": "d57cd81afcee15ba1949ff07a3a1846343e64139260249a6f607236dab7c0144",
     "sequence": 236,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_7425",
