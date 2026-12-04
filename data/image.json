@@ -7695,7 +7695,7 @@
     "operationId": "image:653e16f529c4b4406b8c16f3716830bac9e9fbbbd4fb17978b6dd40e3357d901",
     "sha256": "653e16f529c4b4406b8c16f3716830bac9e9fbbbd4fb17978b6dd40e3357d901",
     "sequence": 239,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_7435",
