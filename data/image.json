@@ -6811,7 +6811,7 @@
     "operationId": "image:49872772c90fce73236dc746c00df936a2e79787c3983dfac631c663b0c13712",
     "sha256": "49872772c90fce73236dc746c00df936a2e79787c3983dfac631c663b0c13712",
     "sequence": 213,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "1370",
