@@ -6811,9 +6811,9 @@
     "operationId": "image:49872772c90fce73236dc746c00df936a2e79787c3983dfac631c663b0c13712",
     "sha256": "49872772c90fce73236dc746c00df936a2e79787c3983dfac631c663b0c13712",
     "sequence": 213,
-    "status": "cdn-pending",
+    "status": "complete",
     "sourceStatus": "complete",
-    "cdnStatus": "pending",
+    "cdnStatus": "published",
     "title": "1370",
     "originalName": "1370.png",
     "filename": "213-1370.png",
@@ -6833,11 +6833,11 @@
     },
     "path": "image/213-1370.png",
     "cdnPath": "/image/213-1370.png",
-    "url": null,
+    "url": "https://jingyan-media-cdn.jingyancdn.workers.dev/image/213-1370.png",
     "createdAt": "2026-12-04T03:27:15.657Z",
     "sourceCompletedAt": "2026-12-04T03:27:18.893Z",
-    "cdnPublishedAt": null,
-    "uploadedAt": null,
+    "cdnPublishedAt": "2026-12-04T03:27:27.960Z",
+    "uploadedAt": "2026-12-04T03:27:27.960Z",
     "uploader": null
   }
 ]
