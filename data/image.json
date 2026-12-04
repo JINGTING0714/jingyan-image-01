@@ -7287,7 +7287,7 @@
     "operationId": "image:b4b8889e9ab83d25b31761447e5c7f6633ff69b3f20fc0bb0a6e0c604c592b36",
     "sha256": "b4b8889e9ab83d25b31761447e5c7f6633ff69b3f20fc0bb0a6e0c604c592b36",
     "sequence": 227,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_7411",
