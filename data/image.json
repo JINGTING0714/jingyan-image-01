@@ -7219,7 +7219,7 @@
     "operationId": "image:1c1ec77f24f71ebbe16420cce5030b3193a6d94176611e4a76b9b0adf6683ff4",
     "sha256": "1c1ec77f24f71ebbe16420cce5030b3193a6d94176611e4a76b9b0adf6683ff4",
     "sequence": 225,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_7408",
