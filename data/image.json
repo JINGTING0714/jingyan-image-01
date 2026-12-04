@@ -7355,7 +7355,7 @@
     "operationId": "image:bede1b986f33ef06137ffcd281dddde7099f3b31e706bc013d33d6964291475a",
     "sha256": "bede1b986f33ef06137ffcd281dddde7099f3b31e706bc013d33d6964291475a",
     "sequence": 229,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_7413",
