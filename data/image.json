@@ -7049,7 +7049,7 @@
     "operationId": "image:0bf46537a9b4f3c6dc0811503711365c4518f0a0a8c4f6002e7efdc3cced845a",
     "sha256": "0bf46537a9b4f3c6dc0811503711365c4518f0a0a8c4f6002e7efdc3cced845a",
     "sequence": 220,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_7387",
