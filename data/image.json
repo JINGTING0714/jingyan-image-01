@@ -6845,7 +6845,7 @@
     "operationId": "image:eea946a6538ecf7aba7253f0b852df9db9fe031e3d6b9bbefc9df243d3a084e2",
     "sha256": "eea946a6538ecf7aba7253f0b852df9db9fe031e3d6b9bbefc9df243d3a084e2",
     "sequence": 214,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_7379",
