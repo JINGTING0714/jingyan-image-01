@@ -7485,5 +7485,39 @@
     "cdnPublishedAt": null,
     "uploadedAt": null,
     "uploader": null
+  },
+  {
+    "id": "image-000233",
+    "operationId": "image:919e30aa070b201288ecc4863b9658b7b71b36a4ac90fadedb4d79b2c6d29d30",
+    "sha256": "919e30aa070b201288ecc4863b9658b7b71b36a4ac90fadedb4d79b2c6d29d30",
+    "sequence": 233,
+    "status": "pending",
+    "sourceStatus": "pending",
+    "cdnStatus": "pending",
+    "title": "IMG_7422",
+    "originalName": "IMG_7422.jpeg",
+    "filename": "233-img-7422.jpeg",
+    "type": "image",
+    "format": "jpeg",
+    "sizeMB": 0.142,
+    "repository": {
+      "id": "image-01",
+      "name": "jingyan-image-01",
+      "fullName": "JINGTING0714/jingyan-image-01"
+    },
+    "source": {
+      "repositoryId": "image-01",
+      "repo": "JINGTING0714/jingyan-image-01",
+      "branch": "main",
+      "path": "image/233-img-7422.jpeg"
+    },
+    "path": "image/233-img-7422.jpeg",
+    "cdnPath": "/image/233-img-7422.jpeg",
+    "url": null,
+    "createdAt": "2026-12-04T10:48:33.651Z",
+    "sourceCompletedAt": null,
+    "cdnPublishedAt": null,
+    "uploadedAt": null,
+    "uploader": null
   }
 ]
