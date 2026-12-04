@@ -7253,7 +7253,7 @@
     "operationId": "image:e991742834dc2e356ed77eb5efeb2f5a35184c23b5ebcf89905370eae17a334b",
     "sha256": "e991742834dc2e356ed77eb5efeb2f5a35184c23b5ebcf89905370eae17a334b",
     "sequence": 226,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_7410",
