@@ -7491,7 +7491,7 @@
     "operationId": "image:919e30aa070b201288ecc4863b9658b7b71b36a4ac90fadedb4d79b2c6d29d30",
     "sha256": "919e30aa070b201288ecc4863b9658b7b71b36a4ac90fadedb4d79b2c6d29d30",
     "sequence": 233,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_7422",
