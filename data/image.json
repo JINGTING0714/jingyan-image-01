@@ -7389,7 +7389,7 @@
     "operationId": "image:ff775df1e537b7c6e61677de6bdf90288e7574ff5fef8227931e42a51a48fc5e",
     "sha256": "ff775df1e537b7c6e61677de6bdf90288e7574ff5fef8227931e42a51a48fc5e",
     "sequence": 230,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_7414",
