@@ -7423,7 +7423,7 @@
     "operationId": "image:84c3d42a3bb6a00cb0fd383d52609214a97d304ad52490444015ac78b620e1b2",
     "sha256": "84c3d42a3bb6a00cb0fd383d52609214a97d304ad52490444015ac78b620e1b2",
     "sequence": 231,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_7420",
