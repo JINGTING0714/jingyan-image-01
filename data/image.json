@@ -7015,7 +7015,7 @@
     "operationId": "image:df0785cfc1891e3b4988b4da86dcf1f94543506dbf104c0d26c95291e9fe8355",
     "sha256": "df0785cfc1891e3b4988b4da86dcf1f94543506dbf104c0d26c95291e9fe8355",
     "sequence": 219,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_7375",
