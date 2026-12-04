@@ -7117,7 +7117,7 @@
     "operationId": "image:8e0749c428ce504f1f8e82429ead38838100b5efd073cebcfe1d39ebb55eda88",
     "sha256": "8e0749c428ce504f1f8e82429ead38838100b5efd073cebcfe1d39ebb55eda88",
     "sequence": 222,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_7383",
