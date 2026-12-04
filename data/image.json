@@ -7151,7 +7151,7 @@
     "operationId": "image:724e4b633dc57afb4f9a847b81308a25ed1bdfb18ffdcb9d4d71b6e1741641e0",
     "sha256": "724e4b633dc57afb4f9a847b81308a25ed1bdfb18ffdcb9d4d71b6e1741641e0",
     "sequence": 223,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "b0972394bd40c7f6d907a00a7696b142",
