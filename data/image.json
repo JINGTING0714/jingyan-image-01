@@ -7763,7 +7763,7 @@
     "operationId": "image:2d1b18e086f1209120684a97c3f30dd695fc4419c77c7971df2d2bd3509c872d",
     "sha256": "2d1b18e086f1209120684a97c3f30dd695fc4419c77c7971df2d2bd3509c872d",
     "sequence": 241,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_7438",
