@@ -7729,7 +7729,7 @@
     "operationId": "image:3ab316a425c8bef8cf604d3b57fa3d664146650f4d64bbcb9fbc57d3458eba7a",
     "sha256": "3ab316a425c8bef8cf604d3b57fa3d664146650f4d64bbcb9fbc57d3458eba7a",
     "sequence": 240,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_7436",
