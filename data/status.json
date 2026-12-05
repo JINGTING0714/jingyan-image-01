@@ -3,15 +3,15 @@
   "repository": "JINGTING0714/jingyan-image-01",
   "id": "image-01",
   "type": "image",
-  "usedMB": 193.341,
+  "usedMB": 193.913,
   "targetMB": 700,
   "overflowToleranceMB": 10,
   "status": "active",
   "state": "active",
   "layout": "legacy-flat",
   "bucketSize": null,
-  "updatedAt": "2026-12-04T22:38:02.106Z",
-  "fileCount": 227,
+  "updatedAt": "2026-12-05T00:01:00.757Z",
+  "fileCount": 228,
   "firstMediaId": "image-000002",
-  "lastMediaId": "image-000239"
+  "lastMediaId": "image-000240"
 }
