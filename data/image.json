@@ -7899,7 +7899,7 @@
     "operationId": "image:d6463948fa944da4a11456e07ca36103554e1996168480bc86a245c935e04a41",
     "sha256": "d6463948fa944da4a11456e07ca36103554e1996168480bc86a245c935e04a41",
     "sequence": 245,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_8476",
