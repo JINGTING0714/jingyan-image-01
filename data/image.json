@@ -7933,7 +7933,7 @@
     "operationId": "image:1cd2b674f87b3e633b271532829c370c17c39f562246433ea59e7b51cd9c5ff5",
     "sha256": "1cd2b674f87b3e633b271532829c370c17c39f562246433ea59e7b51cd9c5ff5",
     "sequence": 246,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_8475",
