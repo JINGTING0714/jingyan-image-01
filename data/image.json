@@ -7865,7 +7865,7 @@
     "operationId": "image:4c1208b52159f6c699dbb1e6034032510b2669b7112725105f8553c0a64c59f4",
     "sha256": "4c1208b52159f6c699dbb1e6034032510b2669b7112725105f8553c0a64c59f4",
     "sequence": 244,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_8477",
