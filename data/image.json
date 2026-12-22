@@ -7967,7 +7967,7 @@
     "operationId": "image:a8be4fda92ba0bcc330f27d704ada119d70ac142e4cf31b32fede7f8603b48af",
     "sha256": "a8be4fda92ba0bcc330f27d704ada119d70ac142e4cf31b32fede7f8603b48af",
     "sequence": 247,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_8472",
