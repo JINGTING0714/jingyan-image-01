@@ -7831,7 +7831,7 @@
     "operationId": "image:8b4f16d88a254a62e6b5892e7febdeb873bf0236a28a1513eb21c8e53cc3903b",
     "sha256": "8b4f16d88a254a62e6b5892e7febdeb873bf0236a28a1513eb21c8e53cc3903b",
     "sequence": 243,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_8478",
