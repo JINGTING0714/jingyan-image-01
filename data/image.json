@@ -8001,7 +8001,7 @@
     "operationId": "image:86395ed256062e5c0c087bbd095bd2c686559e05e089458fdff9fb4cbdc55993",
     "sha256": "86395ed256062e5c0c087bbd095bd2c686559e05e089458fdff9fb4cbdc55993",
     "sequence": 248,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_8660",
