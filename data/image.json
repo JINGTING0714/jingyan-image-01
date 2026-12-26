@@ -8035,7 +8035,7 @@
     "operationId": "image:1b55abe9c39d8028e9c2096244533e1e440a2b5360960f0d78c84a56f2985ff3",
     "sha256": "1b55abe9c39d8028e9c2096244533e1e440a2b5360960f0d78c84a56f2985ff3",
     "sequence": 249,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_8751",
