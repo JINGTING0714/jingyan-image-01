@@ -8103,7 +8103,7 @@
     "operationId": "image:f753e5eceacca91df941cdad0c01ddcf5116c5d3db6c29e05c43d827505ef2ef",
     "sha256": "f753e5eceacca91df941cdad0c01ddcf5116c5d3db6c29e05c43d827505ef2ef",
     "sequence": 251,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_8798",
