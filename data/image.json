@@ -8069,7 +8069,7 @@
     "operationId": "image:0f1427f70151efb4c8697a199c7bc635b7d5b9a0001b6173765bc24defc9b97e",
     "sha256": "0f1427f70151efb4c8697a199c7bc635b7d5b9a0001b6173765bc24defc9b97e",
     "sequence": 250,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_8799",
