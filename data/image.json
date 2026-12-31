@@ -8137,7 +8137,7 @@
     "operationId": "image:73e15da69a03a49e9aaab19e5b5125cf2a14908f660ac11c9245f86d015a64a9",
     "sha256": "73e15da69a03a49e9aaab19e5b5125cf2a14908f660ac11c9245f86d015a64a9",
     "sequence": 252,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "IMG_8840",
